@@ -1,0 +1,4 @@
+renault megane 2 için multimedya bölmesi by 3dhasan on Thingiverse: https://www.thingiverse.com/thing:7135516
+
+Summary:
+bu tasarımda bardaklık bölümüne wv mk 4 golf,bora,jetta araçlarının arka yolcuların bardaklığından ölçülerek yapıldı yeni nesil megan 2 multimedyaları üst kısıma alındığından ve bazı can bus bağlantılarında saatin soketide bağlandığı için saat boşta kalıyor ve alternatif olarak böyle bir çözüm üretilti bu tasarım eski double teyp çerçevesine montajlanıyor ve tırnakları yetmediği için ise iki parça birbirine plastik kaynak ile montajlanıyor ayrıca şarj bölümüne 2 adet type c şarj çıkışı ve multimedyadan gelen 2 adet usb bağlanmaktadır

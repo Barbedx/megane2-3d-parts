@@ -1,0 +1,9 @@
+Renault Megane 2 Scenic 2 stearing wheel cable repair kit by LuMiXiZ on Thingiverse: https://www.thingiverse.com/thing:6952988
+
+Summary:
+This is a stearing wheel repair kit for Renault Megane 2 and Renault Scenic 2. 
+If you hear a crunching sound when turning the steering wheel, check the condition of the ribbon cable as soon as possible. Otherwise, it may break, causing the driver’s airbag and cruise control to malfunction.
+This issue is caused by the breakage of the retaining tab (photos 2 and 3), which causes the ribbon cable to bend at that point and eventually break. As a result, the signal to the airbag and cruise control buttons is interrupted.
+The ring is necessary if the central part has significant play relative to the housing. In this case, you will also need to remove the spring-loaded tab that prevents the central part from rotating. It is not particularly important, so there is no need to worry.
+If it is already too late and your ribbon cable has broken (the airbag warning light has appeared on the dashboard, and the cruise control, if available, is not working), unfortunately, you will need to buy a full repair kit for this unit, which also includes the ribbon cable. Nevertheless, I recommend replacing the retaining tab immediately if its quality seems questionable, because, in my experience, such kits do not last long.
+UPDATED! The model of the retaining tab has been modified. Additionally, after printing, it is recommended to trim it as schematically shown in the last photo. This is done to prevent it from breaking due to contact with protruding parts of the housing.
