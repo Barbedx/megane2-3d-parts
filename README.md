@@ -294,11 +294,12 @@
 
 ## Own models by Barbedx
 
-Free of charge. The licence is not chosen yet.
+Free of charge. Author: Barbedx. Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), only for the folder `own/`, full text in [`own/LICENSE.txt`](own/LICENSE.txt). You may use and change the models, but not sell them; name the author and keep the same licence for changed versions.
 
 | Model | Largest file, mm | Bed 180 mm | Files |
 |---|---|---|---|
 | Display frame for the AFFA3 display with two encoders | 198x62x34 | **must be cut** | [files](own/display-frame-v2) |
+| Frame for the upper slot: original with the cupholder opening, the same with the opening closed (TopBase), and version for the display and two encoders (Frame_top) | 202x60x35 | **must be cut** | [files](own/cupholder-frame) |
 | First version of the frame, also cut in halves for a 180 mm bed; frame for the upper opening; LED stencil | 157x157x62 / 109x62x34 | whole | [files](own/display-frame-v1) |
 | Knobs, light rings and holders for an already printed v1 frame | 28x24x18 | whole | [files](own/display-frame-v1-rescue) |
 | Knobs, light rings, encoder holders and clip test for the upper frame | 35x31x20 | whole | [files](own/encoder-kit-upper-frame) |
@@ -306,7 +307,7 @@ Free of charge. The licence is not chosen yet.
 | T-2CAN board case, sleeve and cap without screws | 48x27x94 | whole | [files](own/t2can-case-v2) |
 | Front height sensor bracket, OEM 8200242702, STL and OpenSCAD | 51x42x31 | whole | [files](own/height-sensor-bracket) |
 
-The display frames in `display-frame-v1` and `display-frame-v2` are changed versions of [Renault Megane 2 display frame](https://www.thingiverse.com/thing:5186509) by shampunka, [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/). They stay under its terms: name the author, no commercial use. The height sensor bracket follows the drawing in [this post](https://driver.top/exp/703450); check its size against your old part.
+The frames in `display-frame-v1`, `display-frame-v2` and `cupholder-frame` are changed versions of, or share geometry with, [Renault Megane 2 display frame](https://www.thingiverse.com/thing:5186509) by shampunka, [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/). When you share them, name both shampunka and Barbedx. The height sensor bracket follows the drawing in [this post](https://driver.top/exp/703450); check its size against your old part.
 
 ## Found in an open Telegram chat
 
@@ -318,7 +319,7 @@ Found in free access in a Telegram chat, licence not stated. Author, please open
 
 ## Licences
 
-**There is no common licence for this repo.** Each model in `parts/` has its own licence, set by its author. Its folder holds the unmodified files, the original `LICENSE.txt` and `SOURCE.md` with the author, the original page and a link to the licence. The other models are links to the author's page.
+**There is no common licence for this repo.** The licence in `own/` covers only that folder; the file in `telegram/` has no stated licence. Each model in `parts/` has its own licence, set by its author. Its folder holds the unmodified files, the original `LICENSE.txt` and `SOURCE.md` with the author, the original page and a link to the licence. The other models are links to the author's page.
 
 - **CC BY-NC**, **-NC-SA**, **-NC-ND**: not for sale, neither the file nor the print.
 - **CC BY-SA**, **-NC-SA**: changed versions must keep the same licence.
