@@ -2,7 +2,7 @@
 
 [Українською](README.uk.md)
 
-227 printable parts for the Megane II, collected from Thingiverse, Printables, MakerWorld, Cults3D, GrabCAD and 3dtoday. 21 of them name the coupe-cabriolet (CC). 58 are stored here with the author's licence, the rest are links. The repo owner's own models and one file found in an open chat are in separate sections. Every link was opened in December 2026.
+227 printable parts for the Megane II, collected from Thingiverse, Printables, MakerWorld, Cults3D, GrabCAD and 3dtoday. 21 of them name the coupe-cabriolet (CC). 59 are stored here with the author's licence, the rest are links. Not in this count: 8 sets of the repo owner's own models and 8 parts found in an open chat; they are in separate sections. Every link was opened in December 2026.
 
 | Group | Parts | Made for the CC | Free |
 |---|---|---|---|
@@ -203,8 +203,8 @@
 | [Bulb access cover](https://cults3d.com/en/3d-model/tool/renault-megane-2-headlight-bulb-access-cover-dust-cap-2002-2009) | Megane II 2002-2009 | probably | STL | ? | ABS/ASA | - | 3.99 EUR | fixandfun | Cults private use | - |
 | [Fog light frame 8200115118](https://cults3d.com/en/3d-model/gadget/renault-megane-2-fog-light-frame-8200115118) | Megane 2 2003-2006 | probably | STL | ? | ASA | - | 3 EUR | kozo | Cults private use | - |
 | [Headlight caps 89045709 / 89072961](https://www.thingiverse.com/thing:4852998) | Scenic III | not verified | STL, 88x100x14 | whole | ABS/ASA | - | free | GreenCopper | CC BY-NC-SA | [files](parts/light/4852998-renault-scenic-headlamp-plug) |
+| [Headlight cover](https://www.printables.com/model/9567) | "Megane", generation not stated | not verified | STL, 105x105x55 | whole | ABS/ASA | 1 | free | bsimon_34129 | CC BY | [files](parts/light/9567-head-lights-cover-for-renault-megane) |
 | [Fog light cover 20100993](https://www.printables.com/model/903093) | "Megane", generation not stated | not verified | STL | ? | ASA | - | free | SANGAKU_1858683 | CC BY | - |
-| [Headlight cover](https://www.printables.com/model/9567) | "Megane", generation not stated | not verified | STL | ? | ABS/ASA | 1 | free | bsimon_34129 | CC BY | - |
 | [Tail light mount repair nut](https://makerworld.com/en/models/2748121) | Megane II | not verified | STL/3MF | ? | PETG (author) | 1 | free | MatijaKlobasa | CC BY-NC | - |
 | [Fog light frame, scan](https://cults3d.com/en/3d-model/tool/renault-megane-2-mk2-front-bumper-fog-light-trim-frame-bezel-high-resolution) | Megane 2 2002-2009 | not verified | 3MF | ? | ASA | - | 6 USD | ScanY | Cults private use | - |
 | [Fog light frame, middle strip](https://cults3d.com/en/3d-model/tool/megane-2-2003-2009-fog-light-frame-middle-strip) | Megane 2 2003-2009 | not verified | STL | ? | ASA | - | 14.90 EUR | Adaplastik | Cults private use | - |
@@ -311,15 +311,30 @@ The frames in `display-frame-v1`, `display-frame-v2` and `cupholder-frame` are c
 
 ## Found in an open Telegram chat
 
-Found in free access in a Telegram chat, licence not stated. Author, please open an issue and the file will be removed.
+Found in free access in a Telegram chat, licence not stated. The licence of `own/` does not cover these files. Author, please open an issue and the file will be removed.
+
+> [!WARNING]
+> **Steering rack bush, read before printing.** It is a steering part.
+>
+> - Print it in nylon, not PLA.
+> - After fitting, check that the steering wheel turns freely and without play. If it sticks or has play, do not drive.
+> - Then inspect it regularly.
+> - There is only one report: half a year of driving in nylon. No guarantee.
 
 | Part | Size, mm | Bed 180 mm | Files |
 |---|---|---|---|
+| **Steering rack bush, right side. Safety part, see the warning above** | 33x37x39 | whole | [files](telegram/steering-rack-bush) |
 | Cowl part, tested in print; a 60 mm bolt was used | 50x125x40 | whole | [files](telegram/cowl) |
+| Door check damper; printed in PETG, 5% infill, reported to hold the door well | 42x20x11 | whole | [files](telegram/door-check-damper) |
+| Clip for the buttons on the driver's door | 12x12x7 | whole | [files](telegram/door-button-clip) |
+| Door handle panel cover | 38x38x17 | whole | [files](telegram/door-handle-panel-cover) |
+| A/C vent cap 7701062156, another model | 42x37x10 | whole | [files](telegram/vent-cap-7701062156) |
+| Cover clip with a ball head, made 20 mm longer; which cover is not stated | 18x19x41 | whole | [files](telegram/cover-clip) |
+| Tool for setting the wiper arm angle, 3 OBJ files | 40x46x3 | whole | [files](telegram/wiper-arm-angle-tool) |
 
 ## Licences
 
-**There is no common licence for this repo.** The licence in `own/` covers only that folder; the file in `telegram/` has no stated licence. Each model in `parts/` has its own licence, set by its author. Its folder holds the unmodified files, the original `LICENSE.txt` and `SOURCE.md` with the author, the original page and a link to the licence. The other models are links to the author's page.
+**There is no common licence for this repo.** The licence in `own/` covers only that folder; the files in `telegram/` have no stated licence. Each model in `parts/` has its own licence, set by its author. Its folder holds the unmodified files, `SOURCE.md` with the author, the original page and a link to the licence, and the original `LICENSE.txt` where the source has one. The other models are links to the author's page.
 
 - **CC BY-NC**, **-NC-SA**, **-NC-ND**: not for sale, neither the file nor the print.
 - **CC BY-SA**, **-NC-SA**: changed versions must keep the same licence.
