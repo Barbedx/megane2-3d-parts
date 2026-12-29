@@ -2,7 +2,7 @@
 
 [Українською](README.uk.md)
 
-227 printable parts for the Megane II, collected from Thingiverse, Printables, MakerWorld, Cults3D, GrabCAD and 3dtoday. 21 of them name the coupe-cabriolet (CC). 59 are stored here with the author's licence, the rest are links. Not in this count: 8 sets of the repo owner's own models and 8 parts found in an open chat; they are in separate sections. Every link was opened in December 2026.
+227 printable parts for the Megane II, collected from Thingiverse, Printables, MakerWorld, Cults3D, GrabCAD and 3dtoday. 21 of them name the coupe-cabriolet (CC). 59 are stored here with the author's licence, the rest are links. Not in this count: 8 sets of the repo owner's own models and 9 parts found in an open chat; they are in separate sections. Every link was opened in December 2026.
 
 | Group | Parts | Made for the CC | Free |
 |---|---|---|---|
@@ -331,6 +331,7 @@ Found in free access in a Telegram chat, licence not stated. The licence of `own
 | A/C vent cap 7701062156, another model | 42x37x10 | whole | [files](telegram/vent-cap-7701062156) |
 | Cover clip with a ball head, made 20 mm longer; which cover is not stated | 18x19x41 | whole | [files](telegram/cover-clip) |
 | Tool for setting the wiper arm angle, 3 OBJ files | 40x46x3 | whole | [files](telegram/wiper-arm-angle-tool) |
+| Left shield, solid or with an opening, whole and in two halves; where it fits is not stated. Reported to fit like the original; flexible plastic advised, a brittle one cracked. The part carries its author's mark | 177x238x20, halves up to 177x122x20 | halves fit | [files](telegram/left-shield) |
 
 ## Licences
 
